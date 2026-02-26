@@ -1,0 +1,87 @@
+{
+  "project_info": {
+    "project_number": "616906912555",
+    "firebase_url": "https://pg29felipe-firebase-app-default-rtdb.firebaseio.com",
+    "project_id": "pg29felipe-firebase-app",
+    "storage_bucket": "pg29felipe-firebase-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616906912555:android:acd0b4278fd5552bb08b6e",
+        "android_client_info": {
+          "package_name": "com.example.myfirebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXxg1deHnAhSevf6bSawJtpFaZNQ1Zriw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616906912555:android:f1918f09c9de4f95b08b6e",
+        "android_client_info": {
+          "package_name": "com.vfs.mytaskapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXxg1deHnAhSevf6bSawJtpFaZNQ1Zriw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616906912555:android:753ba82ef68215aeb08b6e",
+        "android_client_info": {
+          "package_name": "com.vfs.somecoolname"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXxg1deHnAhSevf6bSawJtpFaZNQ1Zriw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616906912555:android:1c6c87d8207b26a5b08b6e",
+        "android_client_info": {
+          "package_name": "com.vfs.taskmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXxg1deHnAhSevf6bSawJtpFaZNQ1Zriw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
